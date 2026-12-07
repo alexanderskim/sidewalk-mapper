@@ -38,6 +38,7 @@
 ## Week of Dec 6, 2026
 
 **Hours:** ~3
+
 **Goal this week:** get the camera, finalize the parts list, order remaining parts
 
 **Done:**
@@ -54,7 +55,7 @@
 **Numbers / results:**
 - None yet
 
-**Photos:** photos/2026-12-06/
+**Photos:** [photos/2026-12-06/](photos/2026-12-06/)
 
 **Next week:**
 - Mon Dec 7: order the remaining parts (tripod/clamp needed before the Dec 11 shim test)
