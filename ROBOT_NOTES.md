@@ -29,8 +29,13 @@ At the desk, use the official 27 W wall supply instead.
 - Candidate hazard rule: p95 ≥ 1.0 cm (½-in lip detected at 1.0 m and 1.5 m indoors). Not yet tested outdoors.
 - Known weaknesses: glare / glossy surfaces → depth dropout or under-reading → keep the line laser.
 
+## Ordered
+- Dec 20, Amazon, ≈ $23.82 + tax, arriving Tue Dec 22. For wiring the laser + hall sensor to the Pi GPIO.
+  - ELEGOO 120pcs Dupont jumper wires (M-F / M-M / F-F, 8 in / 20 cm), $6.28
+  - ELEGOO 3-pack 830-point breadboards, $9.59
+  - Adafruit 2028 Pi T-Cobbler Plus (40-pin GPIO breakout + ribbon cable), $7.95. Pi 5 case lid must come off to plug in the ribbon.
+
 ## Still open
-- Jumper wires (F-F, M-F) + small breadboard: needed for laser + hall sensor. (Order: Dec 20.)
 - Cart (base + wheels): which one?
 - Ball head thread size (1/4"-20 or 3/8"-16).
 - Outdoor sidewalk retest (dry + wet), and a distance sweep (1.0 / 1.25 / 1.5 / 2.0 m).
